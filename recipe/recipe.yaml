@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: onnxslim
-  version: "0.1.99"
+  version: "0.1.100"
   python_min: "3.10"
 
 package:
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/o/onnxslim/onnxslim-${{ version }}.tar.gz
-  sha256: d662d6a6c384b64fe7464527a5865020c4335f8619a4a1272512ca0cc266867c
+  sha256: 2ecb61200f558560f1aace5404daf0c184a18214862c0c0461d86cbc0ecaee9c
 
 build:
   number: 0
